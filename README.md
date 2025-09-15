@@ -89,7 +89,7 @@ Emotions classified:
    ```bash
    python train.py
 
-🔮 Future Work:
+## 🔮 Future Work:
 
     Test on real-world noisy datasets
 
