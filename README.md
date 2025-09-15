@@ -89,7 +89,8 @@ Emotions classified:
    ```bash
    python train.py
 
-🔮 Future Work
+🔮 Future Work:
+
     Test on real-world noisy datasets
 
     Deploy as a web application with Flask/Streamlit
