@@ -29,14 +29,8 @@ Emotions classified:
    - Extract audio file paths & labels  
    - Store in a DataFrame  
 
-   ![Dataset Distribution](images/dataset_distribution.png)
-
 2. **Visualize Audio Signals**  
    - Waveform plots & Spectrograms  
-
-   Example:  
-   ![Waveform - Fear](images/waveplot_fear.png)  
-   ![Spectrogram - Fear](images/spectrogram_fear.png)
 
 3. **Feature Extraction (MFCC)**  
    - Extract 40 MFCC features per audio file  
@@ -48,19 +42,15 @@ Emotions classified:
    - Dropout layers for regularization  
    - Output: Softmax (7 classes)  
 
-   ![Model Summary](images/model_summary.png)
 
 5. **Training**  
    - Train for 30 epochs  
    - Achieved **~98.7% validation accuracy**  
 
-   ![Accuracy Plot](images/accuracy_plot.png)  
-   ![Loss Plot](images/loss_plot.png)
 
 6. **Evaluation**  
    - Confusion Matrix & Classification Report  
 
-   ![Confusion Matrix](images/confusion_matrix.png)
 
 ---
 
