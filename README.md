@@ -76,3 +76,23 @@ Emotions classified:
    ```bash
    git clone https://github.com/ayushtiwari/speech-emotion-recognition.git
    cd speech-emotion-recognition
+
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+
+3. Run Jupyter Notebook:
+   ```bash
+   jupyter notebook
+
+4. Or train model directly:
+   ```bash
+   python train.py
+
+🔮 Future Work
+    Test on real-world noisy datasets
+
+    Deploy as a web application with Flask/Streamlit
+
+    Try advanced architectures (CNN-LSTM, Transformers)
+
